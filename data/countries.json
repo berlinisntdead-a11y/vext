@@ -462,12 +462,6 @@
     "flagFile": "ie.svg"
   },
   {
-    "id": "il",
-    "name": "Israel",
-    "region": "Asia",
-    "flagFile": "il.svg"
-  },
-  {
     "id": "in",
     "name": "India",
     "region": "Asia",
@@ -844,6 +838,12 @@
     "name": "Poland",
     "region": "Europe",
     "flagFile": "pl.svg"
+  },
+  {
+    "id": "ps",
+    "name": "Palestine",
+    "region": "Asia",
+    "flagFile": "ps.svg"
   },
   {
     "id": "pt",

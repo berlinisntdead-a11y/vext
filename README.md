@@ -31,11 +31,15 @@ committed:
 
 ## The roster
 
-The 193 UN member states plus Vatican City — 194 entries.
+194 entries: the UN member list plus Vatican City and Palestine, minus Israel.
 
-Deliberately excluded, all contested or non-member: **Taiwan**, **Kosovo**,
-**Palestine**, **Western Sahara**. Israel is included because it is a UN member
-state, on the same rule that admits every other entry.
+This mirrors the sibling `flagle` project so the two games ask about the same
+countries — it is a deliberate choice, not the plain UN-member rule. Also
+excluded: **Taiwan**, **Kosovo**, **Western Sahara**.
+
+Changing the roster means editing the list in `scripts/build-data.mjs`, running
+`build-data` → `fetch-flags` → `build-properties` → `verify-data`, and adding or
+removing the country from the reference lists in `build-properties.mjs`.
 
 ## The property battery
 

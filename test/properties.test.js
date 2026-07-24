@@ -18,10 +18,11 @@ const membersOf = (prop) =>
   });
 const unsureOf = (prop) => countries.filter((c) => (props.unsure[c.id] ?? []).includes(prop));
 
-test('roster is the 193 UN members plus Vatican City', () => {
+test('roster matches the sibling flagle project', () => {
   assert.equal(countries.length, 194);
   assert.ok(ids.has('va'));
-  for (const excluded of ['tw', 'xk', 'ps', 'eh']) {
+  assert.ok(ids.has('ps'));
+  for (const excluded of ['tw', 'xk', 'eh', 'il']) {
     assert.ok(!ids.has(excluded), `${excluded} should be excluded`);
   }
 });

@@ -780,14 +780,6 @@
         "europe"
       ]
     },
-    "il": {
-      "visual": [
-        "two_colours"
-      ],
-      "factual": [
-        "asia"
-      ]
-    },
     "in": {
       "visual": [
         "contains_circle",
@@ -1346,6 +1338,13 @@
         "europe"
       ]
     },
+    "ps": {
+      "visual": [],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
     "pt": {
       "visual": [
         "coat_of_arms"
@@ -1844,9 +1843,6 @@
       "two_colours",
       "contains_circle"
     ],
-    "il": [
-      "star_single"
-    ],
     "ao": [
       "star_single",
       "single_emblem_centered"
@@ -1962,7 +1958,8 @@
     ],
     "er": [
       "coat_of_arms",
-      "pan_african"
+      "pan_african",
+      "pan_arab"
     ],
     "ir": [
       "coat_of_arms"
@@ -2022,6 +2019,15 @@
     "gd": [
       "diagonal_element",
       "pan_african"
+    ],
+    "ps": [
+      "diagonal_element"
+    ],
+    "jo": [
+      "diagonal_element"
+    ],
+    "sd": [
+      "diagonal_element"
     ],
     "ph": [
       "contains_circle"
@@ -2189,6 +2195,10 @@
       [
         "no",
         "is"
+      ],
+      [
+        "ps",
+        "jo"
       ]
     ],
     "families": {
@@ -2244,7 +2254,8 @@
       "ae": "arabband",
       "jo": "arabband",
       "kw": "arabband",
-      "sd": "arabband"
+      "sd": "arabband",
+      "ps": "arabband"
     }
   }
 }

@@ -45,9 +45,8 @@ const VISUAL = {
       'kp', 'lr', 'ly', 'mh', 'mr', 'ma', 'mz', 'mm', 'my', 'nr', 'pk', 'sn',
       'so', 'ss', 'sr', 'tg', 'tl', 'tn', 'tr', 'vn', 'zw',
     ],
-    // il: Star of David is a hexagram, not the pentagram players scan for.
-    // ao/gq/cr/py/si/na: star(s) only inside an emblem, or a sun read as a star.
-    unsure: ['il', 'ao', 'gq', 'cr', 'py', 'si', 'na'],
+    // Star(s) only inside an emblem, or a sun that reads as a star.
+    unsure: ['ao', 'gq', 'cr', 'py', 'si', 'na'],
   },
 
   // Two or more stars.
@@ -140,9 +139,8 @@ const VISUAL = {
     tier: 'hard',
     yes: [
       'al', 'at', 'bd', 'bh', 'ca', 'ch', 'cn', 'dk', 'fi', 'fm', 'ge', 'gr',
-      'hn', 'id', 'il', 'jp', 'kg', 'kz', 'lv', 'mc', 'mk', 'ma', 'ng', 'pe',
-      'pk', 'pl', 'pw', 'qa', 'sa', 'se', 'sg', 'so', 'tn', 'to', 'tr', 'ua',
-      'vn',
+      'hn', 'id', 'jp', 'kg', 'kz', 'lv', 'mc', 'mk', 'ma', 'ng', 'pe', 'pk',
+      'pl', 'pw', 'qa', 'sa', 'se', 'sg', 'so', 'tn', 'to', 'tr', 'ua', 'vn',
     ],
     // Shades that could be argued as a third colour.
     unsure: ['cy', 'mn', 'nr'],
@@ -162,7 +160,8 @@ const VISUAL = {
       'ba', 'bi', 'bn', 'bt', 'cd', 'cg', 'gb', 'jm', 'kn', 'mk', 'na', 'sb',
       'sc', 'tt', 'tz',
     ],
-    unsure: ['au', 'nz', 'fj', 'tv', 'gy', 'mz', 'gd'],
+    // Hoist triangles read as diagonal to some players and not to others.
+    unsure: ['au', 'nz', 'fj', 'tv', 'gy', 'mz', 'gd', 'ps', 'jo', 'sd'],
   },
 
   // A full circle or disc.
@@ -208,8 +207,8 @@ const PAN = {
   },
   pan_arab: {
     tier: 'hard',
-    yes: ['ae', 'eg', 'iq', 'jo', 'kw', 'ly', 'sd', 'sy', 'ye'],
-    unsure: ['dz', 'ma', 'tn', 'sa', 'om', 'qa', 'bh', 'lb', 'mr', 'so', 'km', 'dj'],
+    yes: ['ae', 'eg', 'iq', 'jo', 'kw', 'ly', 'ps', 'sd', 'sy', 'ye'],
+    unsure: ['dz', 'ma', 'tn', 'sa', 'om', 'qa', 'bh', 'lb', 'mr', 'so', 'km', 'dj', 'er'],
   },
   pan_slavic: {
     tier: 'hard',
@@ -240,6 +239,7 @@ const NEAR_IDENTICAL = [
   ['au', 'nz'],
   ['sk', 'si'],
   ['no', 'is'],
+  ['ps', 'jo'], // identical but for Jordan's white star
 ];
 
 // Layout families. Three or more from one family on the same board is an

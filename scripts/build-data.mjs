@@ -1,9 +1,10 @@
 // One-time: writes data/countries.json from the curated list below.
 //   node scripts/build-data.mjs
 //
-// Roster: the 193 UN member states plus Vatican City (194 entries).
-// Deliberately excluded, all contested or non-member: Taiwan, Kosovo,
-// Palestine, Western Sahara. See README for the reasoning.
+// Roster: 194 entries — the UN member list plus Vatican City and Palestine,
+// minus Israel. This deliberately mirrors the sibling flagle project so the two
+// games ask about the same countries; it is not the plain UN-member rule.
+// Also excluded: Taiwan, Kosovo, Western Sahara. See README.
 //
 // `region` is the game's continent bucket, not a UN geoscheme name — the
 // Americas are split into North/South because the game uses continents as
@@ -99,7 +100,6 @@ const COUNTRIES = [
   ['ir', 'Iran', AS],
   ['iq', 'Iraq', AS],
   ['ie', 'Ireland', EU],
-  ['il', 'Israel', AS],
   ['it', 'Italy', EU],
   ['ci', 'Ivory Coast', AF],
   ['jm', 'Jamaica', NA],
@@ -151,6 +151,7 @@ const COUNTRIES = [
   ['om', 'Oman', AS],
   ['pk', 'Pakistan', AS],
   ['pw', 'Palau', OC],
+  ['ps', 'Palestine', AS],
   ['pa', 'Panama', NA],
   ['pg', 'Papua New Guinea', OC],
   ['py', 'Paraguay', SA],
