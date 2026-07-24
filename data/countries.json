@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "ad",
+    "name": "Andorra",
+    "region": "Europe",
+    "flagFile": "ad.svg"
+  },
+  {
+    "id": "ae",
+    "name": "United Arab Emirates",
+    "region": "Asia",
+    "flagFile": "ae.svg"
+  },
+  {
+    "id": "af",
+    "name": "Afghanistan",
+    "region": "Asia",
+    "flagFile": "af.svg"
+  },
+  {
+    "id": "ag",
+    "name": "Antigua and Barbuda",
+    "region": "North America",
+    "flagFile": "ag.svg"
+  },
+  {
+    "id": "al",
+    "name": "Albania",
+    "region": "Europe",
+    "flagFile": "al.svg"
+  },
+  {
+    "id": "am",
+    "name": "Armenia",
+    "region": "Asia",
+    "flagFile": "am.svg"
+  },
+  {
+    "id": "ao",
+    "name": "Angola",
+    "region": "Africa",
+    "flagFile": "ao.svg"
+  },
+  {
+    "id": "ar",
+    "name": "Argentina",
+    "region": "South America",
+    "flagFile": "ar.svg"
+  },
+  {
+    "id": "at",
+    "name": "Austria",
+    "region": "Europe",
+    "flagFile": "at.svg"
+  },
+  {
+    "id": "au",
+    "name": "Australia",
+    "region": "Oceania",
+    "flagFile": "au.svg"
+  },
+  {
+    "id": "az",
+    "name": "Azerbaijan",
+    "region": "Asia",
+    "flagFile": "az.svg"
+  },
+  {
+    "id": "ba",
+    "name": "Bosnia and Herzegovina",
+    "region": "Europe",
+    "flagFile": "ba.svg"
+  },
+  {
+    "id": "bb",
+    "name": "Barbados",
+    "region": "North America",
+    "flagFile": "bb.svg"
+  },
+  {
+    "id": "bd",
+    "name": "Bangladesh",
+    "region": "Asia",
+    "flagFile": "bd.svg"
+  },
+  {
+    "id": "be",
+    "name": "Belgium",
+    "region": "Europe",
+    "flagFile": "be.svg"
+  },
+  {
+    "id": "bf",
+    "name": "Burkina Faso",
+    "region": "Africa",
+    "flagFile": "bf.svg"
+  },
+  {
+    "id": "bg",
+    "name": "Bulgaria",
+    "region": "Europe",
+    "flagFile": "bg.svg"
+  },
+  {
+    "id": "bh",
+    "name": "Bahrain",
+    "region": "Asia",
+    "flagFile": "bh.svg"
+  },
+  {
+    "id": "bi",
+    "name": "Burundi",
+    "region": "Africa",
+    "flagFile": "bi.svg"
+  },
+  {
+    "id": "bj",
+    "name": "Benin",
+    "region": "Africa",
+    "flagFile": "bj.svg"
+  },
+  {
+    "id": "bn",
+    "name": "Brunei",
+    "region": "Asia",
+    "flagFile": "bn.svg"
+  },
+  {
+    "id": "bo",
+    "name": "Bolivia",
+    "region": "South America",
+    "flagFile": "bo.svg"
+  },
+  {
+    "id": "br",
+    "name": "Brazil",
+    "region": "South America",
+    "flagFile": "br.svg"
+  },
+  {
+    "id": "bs",
+    "name": "Bahamas",
+    "region": "North America",
+    "flagFile": "bs.svg"
+  },
+  {
+    "id": "bt",
+    "name": "Bhutan",
+    "region": "Asia",
+    "flagFile": "bt.svg"
+  },
+  {
+    "id": "bw",
+    "name": "Botswana",
+    "region": "Africa",
+    "flagFile": "bw.svg"
+  },
+  {
+    "id": "by",
+    "name": "Belarus",
+    "region": "Europe",
+    "flagFile": "by.svg"
+  },
+  {
+    "id": "bz",
+    "name": "Belize",
+    "region": "North America",
+    "flagFile": "bz.svg"
+  },
+  {
+    "id": "ca",
+    "name": "Canada",
+    "region": "North America",
+    "flagFile": "ca.svg"
+  },
+  {
+    "id": "cd",
+    "name": "DR Congo",
+    "region": "Africa",
+    "flagFile": "cd.svg"
+  },
+  {
+    "id": "cf",
+    "name": "Central African Republic",
+    "region": "Africa",
+    "flagFile": "cf.svg"
+  },
+  {
+    "id": "cg",
+    "name": "Republic of the Congo",
+    "region": "Africa",
+    "flagFile": "cg.svg"
+  },
+  {
+    "id": "ch",
+    "name": "Switzerland",
+    "region": "Europe",
+    "flagFile": "ch.svg"
+  },
+  {
+    "id": "ci",
+    "name": "Ivory Coast",
+    "region": "Africa",
+    "flagFile": "ci.svg"
+  },
+  {
+    "id": "cl",
+    "name": "Chile",
+    "region": "South America",
+    "flagFile": "cl.svg"
+  },
+  {
+    "id": "cm",
+    "name": "Cameroon",
+    "region": "Africa",
+    "flagFile": "cm.svg"
+  },
+  {
+    "id": "cn",
+    "name": "China",
+    "region": "Asia",
+    "flagFile": "cn.svg"
+  },
+  {
+    "id": "co",
+    "name": "Colombia",
+    "region": "South America",
+    "flagFile": "co.svg"
+  },
+  {
+    "id": "cr",
+    "name": "Costa Rica",
+    "region": "North America",
+    "flagFile": "cr.svg"
+  },
+  {
+    "id": "cu",
+    "name": "Cuba",
+    "region": "North America",
+    "flagFile": "cu.svg"
+  },
+  {
+    "id": "cv",
+    "name": "Cape Verde",
+    "region": "Africa",
+    "flagFile": "cv.svg"
+  },
+  {
+    "id": "cy",
+    "name": "Cyprus",
+    "region": "Europe",
+    "flagFile": "cy.svg"
+  },
+  {
+    "id": "cz",
+    "name": "Czechia",
+    "region": "Europe",
+    "flagFile": "cz.svg"
+  },
+  {
+    "id": "de",
+    "name": "Germany",
+    "region": "Europe",
+    "flagFile": "de.svg"
+  },
+  {
+    "id": "dj",
+    "name": "Djibouti",
+    "region": "Africa",
+    "flagFile": "dj.svg"
+  },
+  {
+    "id": "dk",
+    "name": "Denmark",
+    "region": "Europe",
+    "flagFile": "dk.svg"
+  },
+  {
+    "id": "dm",
+    "name": "Dominica",
+    "region": "North America",
+    "flagFile": "dm.svg"
+  },
+  {
+    "id": "do",
+    "name": "Dominican Republic",
+    "region": "North America",
+    "flagFile": "do.svg"
+  },
+  {
+    "id": "dz",
+    "name": "Algeria",
+    "region": "Africa",
+    "flagFile": "dz.svg"
+  },
+  {
+    "id": "ec",
+    "name": "Ecuador",
+    "region": "South America",
+    "flagFile": "ec.svg"
+  },
+  {
+    "id": "ee",
+    "name": "Estonia",
+    "region": "Europe",
+    "flagFile": "ee.svg"
+  },
+  {
+    "id": "eg",
+    "name": "Egypt",
+    "region": "Africa",
+    "flagFile": "eg.svg"
+  },
+  {
+    "id": "er",
+    "name": "Eritrea",
+    "region": "Africa",
+    "flagFile": "er.svg"
+  },
+  {
+    "id": "es",
+    "name": "Spain",
+    "region": "Europe",
+    "flagFile": "es.svg"
+  },
+  {
+    "id": "et",
+    "name": "Ethiopia",
+    "region": "Africa",
+    "flagFile": "et.svg"
+  },
+  {
+    "id": "fi",
+    "name": "Finland",
+    "region": "Europe",
+    "flagFile": "fi.svg"
+  },
+  {
+    "id": "fj",
+    "name": "Fiji",
+    "region": "Oceania",
+    "flagFile": "fj.svg"
+  },
+  {
+    "id": "fm",
+    "name": "Micronesia",
+    "region": "Oceania",
+    "flagFile": "fm.svg"
+  },
+  {
+    "id": "fr",
+    "name": "France",
+    "region": "Europe",
+    "flagFile": "fr.svg"
+  },
+  {
+    "id": "ga",
+    "name": "Gabon",
+    "region": "Africa",
+    "flagFile": "ga.svg"
+  },
+  {
+    "id": "gb",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "flagFile": "gb.svg"
+  },
+  {
+    "id": "gd",
+    "name": "Grenada",
+    "region": "North America",
+    "flagFile": "gd.svg"
+  },
+  {
+    "id": "ge",
+    "name": "Georgia",
+    "region": "Asia",
+    "flagFile": "ge.svg"
+  },
+  {
+    "id": "gh",
+    "name": "Ghana",
+    "region": "Africa",
+    "flagFile": "gh.svg"
+  },
+  {
+    "id": "gm",
+    "name": "Gambia",
+    "region": "Africa",
+    "flagFile": "gm.svg"
+  },
+  {
+    "id": "gn",
+    "name": "Guinea",
+    "region": "Africa",
+    "flagFile": "gn.svg"
+  },
+  {
+    "id": "gq",
+    "name": "Equatorial Guinea",
+    "region": "Africa",
+    "flagFile": "gq.svg"
+  },
+  {
+    "id": "gr",
+    "name": "Greece",
+    "region": "Europe",
+    "flagFile": "gr.svg"
+  },
+  {
+    "id": "gt",
+    "name": "Guatemala",
+    "region": "North America",
+    "flagFile": "gt.svg"
+  },
+  {
+    "id": "gw",
+    "name": "Guinea-Bissau",
+    "region": "Africa",
+    "flagFile": "gw.svg"
+  },
+  {
+    "id": "gy",
+    "name": "Guyana",
+    "region": "South America",
+    "flagFile": "gy.svg"
+  },
+  {
+    "id": "hn",
+    "name": "Honduras",
+    "region": "North America",
+    "flagFile": "hn.svg"
+  },
+  {
+    "id": "hr",
+    "name": "Croatia",
+    "region": "Europe",
+    "flagFile": "hr.svg"
+  },
+  {
+    "id": "ht",
+    "name": "Haiti",
+    "region": "North America",
+    "flagFile": "ht.svg"
+  },
+  {
+    "id": "hu",
+    "name": "Hungary",
+    "region": "Europe",
+    "flagFile": "hu.svg"
+  },
+  {
+    "id": "id",
+    "name": "Indonesia",
+    "region": "Asia",
+    "flagFile": "id.svg"
+  },
+  {
+    "id": "ie",
+    "name": "Ireland",
+    "region": "Europe",
+    "flagFile": "ie.svg"
+  },
+  {
+    "id": "il",
+    "name": "Israel",
+    "region": "Asia",
+    "flagFile": "il.svg"
+  },
+  {
+    "id": "in",
+    "name": "India",
+    "region": "Asia",
+    "flagFile": "in.svg"
+  },
+  {
+    "id": "iq",
+    "name": "Iraq",
+    "region": "Asia",
+    "flagFile": "iq.svg"
+  },
+  {
+    "id": "ir",
+    "name": "Iran",
+    "region": "Asia",
+    "flagFile": "ir.svg"
+  },
+  {
+    "id": "is",
+    "name": "Iceland",
+    "region": "Europe",
+    "flagFile": "is.svg"
+  },
+  {
+    "id": "it",
+    "name": "Italy",
+    "region": "Europe",
+    "flagFile": "it.svg"
+  },
+  {
+    "id": "jm",
+    "name": "Jamaica",
+    "region": "North America",
+    "flagFile": "jm.svg"
+  },
+  {
+    "id": "jo",
+    "name": "Jordan",
+    "region": "Asia",
+    "flagFile": "jo.svg"
+  },
+  {
+    "id": "jp",
+    "name": "Japan",
+    "region": "Asia",
+    "flagFile": "jp.svg"
+  },
+  {
+    "id": "ke",
+    "name": "Kenya",
+    "region": "Africa",
+    "flagFile": "ke.svg"
+  },
+  {
+    "id": "kg",
+    "name": "Kyrgyzstan",
+    "region": "Asia",
+    "flagFile": "kg.svg"
+  },
+  {
+    "id": "kh",
+    "name": "Cambodia",
+    "region": "Asia",
+    "flagFile": "kh.svg"
+  },
+  {
+    "id": "ki",
+    "name": "Kiribati",
+    "region": "Oceania",
+    "flagFile": "ki.svg"
+  },
+  {
+    "id": "km",
+    "name": "Comoros",
+    "region": "Africa",
+    "flagFile": "km.svg"
+  },
+  {
+    "id": "kn",
+    "name": "Saint Kitts and Nevis",
+    "region": "North America",
+    "flagFile": "kn.svg"
+  },
+  {
+    "id": "kp",
+    "name": "North Korea",
+    "region": "Asia",
+    "flagFile": "kp.svg"
+  },
+  {
+    "id": "kr",
+    "name": "South Korea",
+    "region": "Asia",
+    "flagFile": "kr.svg"
+  },
+  {
+    "id": "kw",
+    "name": "Kuwait",
+    "region": "Asia",
+    "flagFile": "kw.svg"
+  },
+  {
+    "id": "kz",
+    "name": "Kazakhstan",
+    "region": "Asia",
+    "flagFile": "kz.svg"
+  },
+  {
+    "id": "la",
+    "name": "Laos",
+    "region": "Asia",
+    "flagFile": "la.svg"
+  },
+  {
+    "id": "lb",
+    "name": "Lebanon",
+    "region": "Asia",
+    "flagFile": "lb.svg"
+  },
+  {
+    "id": "lc",
+    "name": "Saint Lucia",
+    "region": "North America",
+    "flagFile": "lc.svg"
+  },
+  {
+    "id": "li",
+    "name": "Liechtenstein",
+    "region": "Europe",
+    "flagFile": "li.svg"
+  },
+  {
+    "id": "lk",
+    "name": "Sri Lanka",
+    "region": "Asia",
+    "flagFile": "lk.svg"
+  },
+  {
+    "id": "lr",
+    "name": "Liberia",
+    "region": "Africa",
+    "flagFile": "lr.svg"
+  },
+  {
+    "id": "ls",
+    "name": "Lesotho",
+    "region": "Africa",
+    "flagFile": "ls.svg"
+  },
+  {
+    "id": "lt",
+    "name": "Lithuania",
+    "region": "Europe",
+    "flagFile": "lt.svg"
+  },
+  {
+    "id": "lu",
+    "name": "Luxembourg",
+    "region": "Europe",
+    "flagFile": "lu.svg"
+  },
+  {
+    "id": "lv",
+    "name": "Latvia",
+    "region": "Europe",
+    "flagFile": "lv.svg"
+  },
+  {
+    "id": "ly",
+    "name": "Libya",
+    "region": "Africa",
+    "flagFile": "ly.svg"
+  },
+  {
+    "id": "ma",
+    "name": "Morocco",
+    "region": "Africa",
+    "flagFile": "ma.svg"
+  },
+  {
+    "id": "mc",
+    "name": "Monaco",
+    "region": "Europe",
+    "flagFile": "mc.svg"
+  },
+  {
+    "id": "md",
+    "name": "Moldova",
+    "region": "Europe",
+    "flagFile": "md.svg"
+  },
+  {
+    "id": "me",
+    "name": "Montenegro",
+    "region": "Europe",
+    "flagFile": "me.svg"
+  },
+  {
+    "id": "mg",
+    "name": "Madagascar",
+    "region": "Africa",
+    "flagFile": "mg.svg"
+  },
+  {
+    "id": "mh",
+    "name": "Marshall Islands",
+    "region": "Oceania",
+    "flagFile": "mh.svg"
+  },
+  {
+    "id": "mk",
+    "name": "North Macedonia",
+    "region": "Europe",
+    "flagFile": "mk.svg"
+  },
+  {
+    "id": "ml",
+    "name": "Mali",
+    "region": "Africa",
+    "flagFile": "ml.svg"
+  },
+  {
+    "id": "mm",
+    "name": "Myanmar",
+    "region": "Asia",
+    "flagFile": "mm.svg"
+  },
+  {
+    "id": "mn",
+    "name": "Mongolia",
+    "region": "Asia",
+    "flagFile": "mn.svg"
+  },
+  {
+    "id": "mr",
+    "name": "Mauritania",
+    "region": "Africa",
+    "flagFile": "mr.svg"
+  },
+  {
+    "id": "mt",
+    "name": "Malta",
+    "region": "Europe",
+    "flagFile": "mt.svg"
+  },
+  {
+    "id": "mu",
+    "name": "Mauritius",
+    "region": "Africa",
+    "flagFile": "mu.svg"
+  },
+  {
+    "id": "mv",
+    "name": "Maldives",
+    "region": "Asia",
+    "flagFile": "mv.svg"
+  },
+  {
+    "id": "mw",
+    "name": "Malawi",
+    "region": "Africa",
+    "flagFile": "mw.svg"
+  },
+  {
+    "id": "mx",
+    "name": "Mexico",
+    "region": "North America",
+    "flagFile": "mx.svg"
+  },
+  {
+    "id": "my",
+    "name": "Malaysia",
+    "region": "Asia",
+    "flagFile": "my.svg"
+  },
+  {
+    "id": "mz",
+    "name": "Mozambique",
+    "region": "Africa",
+    "flagFile": "mz.svg"
+  },
+  {
+    "id": "na",
+    "name": "Namibia",
+    "region": "Africa",
+    "flagFile": "na.svg"
+  },
+  {
+    "id": "ne",
+    "name": "Niger",
+    "region": "Africa",
+    "flagFile": "ne.svg"
+  },
+  {
+    "id": "ng",
+    "name": "Nigeria",
+    "region": "Africa",
+    "flagFile": "ng.svg"
+  },
+  {
+    "id": "ni",
+    "name": "Nicaragua",
+    "region": "North America",
+    "flagFile": "ni.svg"
+  },
+  {
+    "id": "nl",
+    "name": "Netherlands",
+    "region": "Europe",
+    "flagFile": "nl.svg"
+  },
+  {
+    "id": "no",
+    "name": "Norway",
+    "region": "Europe",
+    "flagFile": "no.svg"
+  },
+  {
+    "id": "np",
+    "name": "Nepal",
+    "region": "Asia",
+    "flagFile": "np.svg"
+  },
+  {
+    "id": "nr",
+    "name": "Nauru",
+    "region": "Oceania",
+    "flagFile": "nr.svg"
+  },
+  {
+    "id": "nz",
+    "name": "New Zealand",
+    "region": "Oceania",
+    "flagFile": "nz.svg"
+  },
+  {
+    "id": "om",
+    "name": "Oman",
+    "region": "Asia",
+    "flagFile": "om.svg"
+  },
+  {
+    "id": "pa",
+    "name": "Panama",
+    "region": "North America",
+    "flagFile": "pa.svg"
+  },
+  {
+    "id": "pe",
+    "name": "Peru",
+    "region": "South America",
+    "flagFile": "pe.svg"
+  },
+  {
+    "id": "pg",
+    "name": "Papua New Guinea",
+    "region": "Oceania",
+    "flagFile": "pg.svg"
+  },
+  {
+    "id": "ph",
+    "name": "Philippines",
+    "region": "Asia",
+    "flagFile": "ph.svg"
+  },
+  {
+    "id": "pk",
+    "name": "Pakistan",
+    "region": "Asia",
+    "flagFile": "pk.svg"
+  },
+  {
+    "id": "pl",
+    "name": "Poland",
+    "region": "Europe",
+    "flagFile": "pl.svg"
+  },
+  {
+    "id": "pt",
+    "name": "Portugal",
+    "region": "Europe",
+    "flagFile": "pt.svg"
+  },
+  {
+    "id": "pw",
+    "name": "Palau",
+    "region": "Oceania",
+    "flagFile": "pw.svg"
+  },
+  {
+    "id": "py",
+    "name": "Paraguay",
+    "region": "South America",
+    "flagFile": "py.svg"
+  },
+  {
+    "id": "qa",
+    "name": "Qatar",
+    "region": "Asia",
+    "flagFile": "qa.svg"
+  },
+  {
+    "id": "ro",
+    "name": "Romania",
+    "region": "Europe",
+    "flagFile": "ro.svg"
+  },
+  {
+    "id": "rs",
+    "name": "Serbia",
+    "region": "Europe",
+    "flagFile": "rs.svg"
+  },
+  {
+    "id": "ru",
+    "name": "Russia",
+    "region": "Europe",
+    "flagFile": "ru.svg"
+  },
+  {
+    "id": "rw",
+    "name": "Rwanda",
+    "region": "Africa",
+    "flagFile": "rw.svg"
+  },
+  {
+    "id": "sa",
+    "name": "Saudi Arabia",
+    "region": "Asia",
+    "flagFile": "sa.svg"
+  },
+  {
+    "id": "sb",
+    "name": "Solomon Islands",
+    "region": "Oceania",
+    "flagFile": "sb.svg"
+  },
+  {
+    "id": "sc",
+    "name": "Seychelles",
+    "region": "Africa",
+    "flagFile": "sc.svg"
+  },
+  {
+    "id": "sd",
+    "name": "Sudan",
+    "region": "Africa",
+    "flagFile": "sd.svg"
+  },
+  {
+    "id": "se",
+    "name": "Sweden",
+    "region": "Europe",
+    "flagFile": "se.svg"
+  },
+  {
+    "id": "sg",
+    "name": "Singapore",
+    "region": "Asia",
+    "flagFile": "sg.svg"
+  },
+  {
+    "id": "si",
+    "name": "Slovenia",
+    "region": "Europe",
+    "flagFile": "si.svg"
+  },
+  {
+    "id": "sk",
+    "name": "Slovakia",
+    "region": "Europe",
+    "flagFile": "sk.svg"
+  },
+  {
+    "id": "sl",
+    "name": "Sierra Leone",
+    "region": "Africa",
+    "flagFile": "sl.svg"
+  },
+  {
+    "id": "sm",
+    "name": "San Marino",
+    "region": "Europe",
+    "flagFile": "sm.svg"
+  },
+  {
+    "id": "sn",
+    "name": "Senegal",
+    "region": "Africa",
+    "flagFile": "sn.svg"
+  },
+  {
+    "id": "so",
+    "name": "Somalia",
+    "region": "Africa",
+    "flagFile": "so.svg"
+  },
+  {
+    "id": "sr",
+    "name": "Suriname",
+    "region": "South America",
+    "flagFile": "sr.svg"
+  },
+  {
+    "id": "ss",
+    "name": "South Sudan",
+    "region": "Africa",
+    "flagFile": "ss.svg"
+  },
+  {
+    "id": "st",
+    "name": "São Tomé and Príncipe",
+    "region": "Africa",
+    "flagFile": "st.svg"
+  },
+  {
+    "id": "sv",
+    "name": "El Salvador",
+    "region": "North America",
+    "flagFile": "sv.svg"
+  },
+  {
+    "id": "sy",
+    "name": "Syria",
+    "region": "Asia",
+    "flagFile": "sy.svg"
+  },
+  {
+    "id": "sz",
+    "name": "Eswatini",
+    "region": "Africa",
+    "flagFile": "sz.svg"
+  },
+  {
+    "id": "td",
+    "name": "Chad",
+    "region": "Africa",
+    "flagFile": "td.svg"
+  },
+  {
+    "id": "tg",
+    "name": "Togo",
+    "region": "Africa",
+    "flagFile": "tg.svg"
+  },
+  {
+    "id": "th",
+    "name": "Thailand",
+    "region": "Asia",
+    "flagFile": "th.svg"
+  },
+  {
+    "id": "tj",
+    "name": "Tajikistan",
+    "region": "Asia",
+    "flagFile": "tj.svg"
+  },
+  {
+    "id": "tl",
+    "name": "Timor-Leste",
+    "region": "Asia",
+    "flagFile": "tl.svg"
+  },
+  {
+    "id": "tm",
+    "name": "Turkmenistan",
+    "region": "Asia",
+    "flagFile": "tm.svg"
+  },
+  {
+    "id": "tn",
+    "name": "Tunisia",
+    "region": "Africa",
+    "flagFile": "tn.svg"
+  },
+  {
+    "id": "to",
+    "name": "Tonga",
+    "region": "Oceania",
+    "flagFile": "to.svg"
+  },
+  {
+    "id": "tr",
+    "name": "Turkey",
+    "region": "Asia",
+    "flagFile": "tr.svg"
+  },
+  {
+    "id": "tt",
+    "name": "Trinidad and Tobago",
+    "region": "North America",
+    "flagFile": "tt.svg"
+  },
+  {
+    "id": "tv",
+    "name": "Tuvalu",
+    "region": "Oceania",
+    "flagFile": "tv.svg"
+  },
+  {
+    "id": "tz",
+    "name": "Tanzania",
+    "region": "Africa",
+    "flagFile": "tz.svg"
+  },
+  {
+    "id": "ua",
+    "name": "Ukraine",
+    "region": "Europe",
+    "flagFile": "ua.svg"
+  },
+  {
+    "id": "ug",
+    "name": "Uganda",
+    "region": "Africa",
+    "flagFile": "ug.svg"
+  },
+  {
+    "id": "us",
+    "name": "United States",
+    "region": "North America",
+    "flagFile": "us.svg"
+  },
+  {
+    "id": "uy",
+    "name": "Uruguay",
+    "region": "South America",
+    "flagFile": "uy.svg"
+  },
+  {
+    "id": "uz",
+    "name": "Uzbekistan",
+    "region": "Asia",
+    "flagFile": "uz.svg"
+  },
+  {
+    "id": "va",
+    "name": "Vatican City",
+    "region": "Europe",
+    "flagFile": "va.svg"
+  },
+  {
+    "id": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "region": "North America",
+    "flagFile": "vc.svg"
+  },
+  {
+    "id": "ve",
+    "name": "Venezuela",
+    "region": "South America",
+    "flagFile": "ve.svg"
+  },
+  {
+    "id": "vn",
+    "name": "Vietnam",
+    "region": "Asia",
+    "flagFile": "vn.svg"
+  },
+  {
+    "id": "vu",
+    "name": "Vanuatu",
+    "region": "Oceania",
+    "flagFile": "vu.svg"
+  },
+  {
+    "id": "ws",
+    "name": "Samoa",
+    "region": "Oceania",
+    "flagFile": "ws.svg"
+  },
+  {
+    "id": "ye",
+    "name": "Yemen",
+    "region": "Asia",
+    "flagFile": "ye.svg"
+  },
+  {
+    "id": "za",
+    "name": "South Africa",
+    "region": "Africa",
+    "flagFile": "za.svg"
+  },
+  {
+    "id": "zm",
+    "name": "Zambia",
+    "region": "Africa",
+    "flagFile": "zm.svg"
+  },
+  {
+    "id": "zw",
+    "name": "Zimbabwe",
+    "region": "Africa",
+    "flagFile": "zw.svg"
+  }
+]

@@ -1,0 +1,2250 @@
+{
+  "meta": {
+    "crescent": {
+      "kind": "visual",
+      "tier": "easy"
+    },
+    "star_single": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "stars_multiple": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "sun": {
+      "kind": "visual",
+      "tier": "easy"
+    },
+    "cross": {
+      "kind": "visual",
+      "tier": "easy"
+    },
+    "canton": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "contains_animal": {
+      "kind": "visual",
+      "tier": "easy"
+    },
+    "coat_of_arms": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "contains_text": {
+      "kind": "visual",
+      "tier": "easy"
+    },
+    "triband_horizontal": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "triband_vertical": {
+      "kind": "visual",
+      "tier": "hard"
+    },
+    "two_colours": {
+      "kind": "visual",
+      "tier": "hard"
+    },
+    "single_emblem_centered": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "diagonal_element": {
+      "kind": "visual",
+      "tier": "medium"
+    },
+    "contains_circle": {
+      "kind": "visual",
+      "tier": "easy"
+    },
+    "landlocked": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "island": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "pan_african": {
+      "kind": "factual",
+      "tier": "hard"
+    },
+    "pan_arab": {
+      "kind": "factual",
+      "tier": "hard"
+    },
+    "pan_slavic": {
+      "kind": "factual",
+      "tier": "hard"
+    },
+    "africa": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "asia": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "europe": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "north_america": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "south_america": {
+      "kind": "factual",
+      "tier": "medium"
+    },
+    "oceania": {
+      "kind": "factual",
+      "tier": "medium"
+    }
+  },
+  "countries": {
+    "ad": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "ae": {
+      "visual": [],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
+    "af": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "ag": {
+      "visual": [
+        "sun"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "al": {
+      "visual": [
+        "contains_animal",
+        "single_emblem_centered",
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "am": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "ao": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "ar": {
+      "visual": [
+        "contains_circle",
+        "sun"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "at": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "au": {
+      "visual": [
+        "canton",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "az": {
+      "visual": [
+        "crescent",
+        "star_single"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "ba": {
+      "visual": [
+        "diagonal_element",
+        "stars_multiple"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "bb": {
+      "visual": [],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "bd": {
+      "visual": [
+        "contains_circle",
+        "single_emblem_centered",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "be": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "bf": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "landlocked",
+        "pan_african"
+      ]
+    },
+    "bg": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "bh": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "asia",
+        "island"
+      ]
+    },
+    "bi": {
+      "visual": [
+        "diagonal_element",
+        "stars_multiple"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "bj": {
+      "visual": [],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "bn": {
+      "visual": [
+        "contains_text",
+        "diagonal_element"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "bo": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "landlocked",
+        "south_america"
+      ]
+    },
+    "br": {
+      "visual": [
+        "contains_circle",
+        "contains_text",
+        "stars_multiple"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "bs": {
+      "visual": [],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "bt": {
+      "visual": [
+        "contains_animal",
+        "diagonal_element"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "bw": {
+      "visual": [],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "by": {
+      "visual": [],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "bz": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "ca": {
+      "visual": [
+        "single_emblem_centered",
+        "two_colours"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "cd": {
+      "visual": [
+        "diagonal_element",
+        "star_single"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "cf": {
+      "visual": [
+        "canton",
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "cg": {
+      "visual": [
+        "diagonal_element"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "ch": {
+      "visual": [
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "ci": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "cl": {
+      "visual": [
+        "canton",
+        "star_single"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "cm": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "cn": {
+      "visual": [
+        "canton",
+        "stars_multiple",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "co": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "cr": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "cu": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "cv": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "africa",
+        "island"
+      ]
+    },
+    "cy": {
+      "visual": [
+        "single_emblem_centered"
+      ],
+      "factual": [
+        "europe",
+        "island"
+      ]
+    },
+    "cz": {
+      "visual": [],
+      "factual": [
+        "europe",
+        "landlocked",
+        "pan_slavic"
+      ]
+    },
+    "de": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "dj": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "dk": {
+      "visual": [
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "dm": {
+      "visual": [
+        "contains_animal",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "do": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text",
+        "cross"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "dz": {
+      "visual": [
+        "crescent"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "ec": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "ee": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "eg": {
+      "visual": [
+        "contains_animal"
+      ],
+      "factual": [
+        "africa",
+        "pan_arab"
+      ]
+    },
+    "er": {
+      "visual": [],
+      "factual": [
+        "africa"
+      ]
+    },
+    "es": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "et": {
+      "visual": [
+        "contains_circle",
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "landlocked",
+        "pan_african"
+      ]
+    },
+    "fi": {
+      "visual": [
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "fj": {
+      "visual": [
+        "canton",
+        "coat_of_arms"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "fm": {
+      "visual": [
+        "stars_multiple",
+        "two_colours"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "fr": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "ga": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "gb": {
+      "visual": [
+        "cross",
+        "diagonal_element"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "gd": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "ge": {
+      "visual": [
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "gh": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "gm": {
+      "visual": [],
+      "factual": [
+        "africa"
+      ]
+    },
+    "gn": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "gq": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "gr": {
+      "visual": [
+        "canton",
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "gt": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal",
+        "contains_text"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "gw": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "gy": {
+      "visual": [],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "hn": {
+      "visual": [
+        "stars_multiple",
+        "two_colours"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "hr": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe",
+        "pan_slavic"
+      ]
+    },
+    "ht": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "hu": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "id": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "ie": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "il": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "in": {
+      "visual": [
+        "contains_circle",
+        "single_emblem_centered"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "iq": {
+      "visual": [
+        "contains_text"
+      ],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
+    "ir": {
+      "visual": [
+        "contains_text"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "is": {
+      "visual": [
+        "cross"
+      ],
+      "factual": [
+        "europe",
+        "island"
+      ]
+    },
+    "it": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "jm": {
+      "visual": [
+        "diagonal_element"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "jo": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
+    "jp": {
+      "visual": [
+        "contains_circle",
+        "single_emblem_centered",
+        "two_colours"
+      ],
+      "factual": [
+        "asia",
+        "island"
+      ]
+    },
+    "ke": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "kg": {
+      "visual": [
+        "contains_circle",
+        "single_emblem_centered",
+        "sun",
+        "two_colours"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "kh": {
+      "visual": [
+        "single_emblem_centered"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "ki": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal",
+        "sun"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "km": {
+      "visual": [
+        "crescent",
+        "stars_multiple"
+      ],
+      "factual": [
+        "africa",
+        "island"
+      ]
+    },
+    "kn": {
+      "visual": [
+        "diagonal_element",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "kp": {
+      "visual": [
+        "contains_circle",
+        "star_single"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "kr": {
+      "visual": [
+        "contains_circle"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "kw": {
+      "visual": [],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
+    "kz": {
+      "visual": [
+        "contains_animal",
+        "sun",
+        "two_colours"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "la": {
+      "visual": [
+        "contains_circle"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "lb": {
+      "visual": [
+        "single_emblem_centered"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "lc": {
+      "visual": [],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "li": {
+      "visual": [],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "lk": {
+      "visual": [
+        "contains_animal"
+      ],
+      "factual": [
+        "asia",
+        "island"
+      ]
+    },
+    "lr": {
+      "visual": [
+        "canton",
+        "star_single"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "ls": {
+      "visual": [],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "lt": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "lu": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "lv": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "ly": {
+      "visual": [
+        "crescent",
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "pan_arab"
+      ]
+    },
+    "ma": {
+      "visual": [
+        "single_emblem_centered",
+        "star_single",
+        "two_colours"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "mc": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "md": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "me": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal",
+        "single_emblem_centered"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "mg": {
+      "visual": [],
+      "factual": [
+        "africa",
+        "island"
+      ]
+    },
+    "mh": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "mk": {
+      "visual": [
+        "contains_circle",
+        "diagonal_element",
+        "sun",
+        "two_colours"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "ml": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "africa",
+        "landlocked",
+        "pan_african"
+      ]
+    },
+    "mm": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "mn": {
+      "visual": [],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "mr": {
+      "visual": [
+        "crescent",
+        "star_single"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "mt": {
+      "visual": [],
+      "factual": [
+        "europe",
+        "island"
+      ]
+    },
+    "mu": {
+      "visual": [],
+      "factual": [
+        "africa",
+        "island"
+      ]
+    },
+    "mv": {
+      "visual": [
+        "crescent"
+      ],
+      "factual": [
+        "asia",
+        "island"
+      ]
+    },
+    "mw": {
+      "visual": [
+        "contains_circle",
+        "sun"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "mx": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "my": {
+      "visual": [
+        "canton",
+        "crescent",
+        "star_single"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "mz": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "na": {
+      "visual": [
+        "contains_circle",
+        "diagonal_element",
+        "sun"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "ne": {
+      "visual": [
+        "contains_circle"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "ng": {
+      "visual": [
+        "triband_vertical",
+        "two_colours"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "ni": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "nl": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "no": {
+      "visual": [
+        "cross"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "np": {
+      "visual": [
+        "sun"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "nr": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "nz": {
+      "visual": [
+        "canton",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "om": {
+      "visual": [],
+      "factual": [
+        "asia"
+      ]
+    },
+    "pa": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "pe": {
+      "visual": [
+        "triband_vertical",
+        "two_colours"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "pg": {
+      "visual": [
+        "contains_animal",
+        "stars_multiple"
+      ],
+      "factual": [
+        "oceania"
+      ]
+    },
+    "ph": {
+      "visual": [
+        "stars_multiple",
+        "sun"
+      ],
+      "factual": [
+        "asia",
+        "island"
+      ]
+    },
+    "pk": {
+      "visual": [
+        "crescent",
+        "star_single",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "pl": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "pt": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "pw": {
+      "visual": [
+        "contains_circle",
+        "two_colours"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "py": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text"
+      ],
+      "factual": [
+        "landlocked",
+        "south_america"
+      ]
+    },
+    "qa": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "ro": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "rs": {
+      "visual": [
+        "coat_of_arms",
+        "contains_animal"
+      ],
+      "factual": [
+        "europe",
+        "landlocked",
+        "pan_slavic"
+      ]
+    },
+    "ru": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "europe",
+        "pan_slavic"
+      ]
+    },
+    "rw": {
+      "visual": [
+        "contains_circle",
+        "sun"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "sa": {
+      "visual": [
+        "contains_text",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "sb": {
+      "visual": [
+        "diagonal_element",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "sc": {
+      "visual": [
+        "diagonal_element"
+      ],
+      "factual": [
+        "africa",
+        "island"
+      ]
+    },
+    "sd": {
+      "visual": [],
+      "factual": [
+        "africa",
+        "pan_arab"
+      ]
+    },
+    "se": {
+      "visual": [
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "sg": {
+      "visual": [
+        "crescent",
+        "stars_multiple",
+        "two_colours"
+      ],
+      "factual": [
+        "asia",
+        "island"
+      ]
+    },
+    "si": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe",
+        "pan_slavic"
+      ]
+    },
+    "sk": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe",
+        "landlocked",
+        "pan_slavic"
+      ]
+    },
+    "sl": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "sm": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "sn": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "so": {
+      "visual": [
+        "single_emblem_centered",
+        "star_single",
+        "two_colours"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "sr": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "ss": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "st": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "africa",
+        "island",
+        "pan_african"
+      ]
+    },
+    "sv": {
+      "visual": [
+        "coat_of_arms",
+        "contains_text"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "sy": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
+    "sz": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "td": {
+      "visual": [
+        "triband_vertical"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "tg": {
+      "visual": [
+        "canton",
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "pan_african"
+      ]
+    },
+    "th": {
+      "visual": [],
+      "factual": [
+        "asia"
+      ]
+    },
+    "tj": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "tl": {
+      "visual": [
+        "star_single"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "tm": {
+      "visual": [
+        "crescent",
+        "stars_multiple"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "tn": {
+      "visual": [
+        "contains_circle",
+        "crescent",
+        "single_emblem_centered",
+        "star_single",
+        "two_colours"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "to": {
+      "visual": [
+        "canton",
+        "cross",
+        "two_colours"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "tr": {
+      "visual": [
+        "crescent",
+        "star_single",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "tt": {
+      "visual": [
+        "diagonal_element"
+      ],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "tv": {
+      "visual": [
+        "canton",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "tz": {
+      "visual": [
+        "diagonal_element"
+      ],
+      "factual": [
+        "africa"
+      ]
+    },
+    "ua": {
+      "visual": [
+        "two_colours"
+      ],
+      "factual": [
+        "europe"
+      ]
+    },
+    "ug": {
+      "visual": [
+        "contains_animal"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "us": {
+      "visual": [
+        "canton",
+        "stars_multiple"
+      ],
+      "factual": [
+        "north_america"
+      ]
+    },
+    "uy": {
+      "visual": [
+        "sun"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "uz": {
+      "visual": [
+        "crescent",
+        "stars_multiple"
+      ],
+      "factual": [
+        "asia",
+        "landlocked"
+      ]
+    },
+    "va": {
+      "visual": [
+        "coat_of_arms"
+      ],
+      "factual": [
+        "europe",
+        "landlocked"
+      ]
+    },
+    "vc": {
+      "visual": [],
+      "factual": [
+        "island",
+        "north_america"
+      ]
+    },
+    "ve": {
+      "visual": [
+        "stars_multiple"
+      ],
+      "factual": [
+        "south_america"
+      ]
+    },
+    "vn": {
+      "visual": [
+        "single_emblem_centered",
+        "star_single",
+        "two_colours"
+      ],
+      "factual": [
+        "asia"
+      ]
+    },
+    "vu": {
+      "visual": [],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "ws": {
+      "visual": [
+        "canton",
+        "stars_multiple"
+      ],
+      "factual": [
+        "island",
+        "oceania"
+      ]
+    },
+    "ye": {
+      "visual": [
+        "triband_horizontal"
+      ],
+      "factual": [
+        "asia",
+        "pan_arab"
+      ]
+    },
+    "za": {
+      "visual": [],
+      "factual": [
+        "africa"
+      ]
+    },
+    "zm": {
+      "visual": [
+        "contains_animal"
+      ],
+      "factual": [
+        "africa",
+        "landlocked"
+      ]
+    },
+    "zw": {
+      "visual": [
+        "contains_animal",
+        "star_single"
+      ],
+      "factual": [
+        "africa",
+        "landlocked",
+        "pan_african"
+      ]
+    }
+  },
+  "unsure": {
+    "np": [
+      "crescent"
+    ],
+    "bn": [
+      "crescent",
+      "island"
+    ],
+    "mn": [
+      "crescent",
+      "sun",
+      "contains_animal",
+      "coat_of_arms",
+      "two_colours",
+      "contains_circle"
+    ],
+    "il": [
+      "star_single"
+    ],
+    "ao": [
+      "star_single",
+      "single_emblem_centered"
+    ],
+    "gq": [
+      "star_single",
+      "stars_multiple",
+      "contains_text"
+    ],
+    "cr": [
+      "star_single",
+      "stars_multiple",
+      "contains_text",
+      "pan_slavic"
+    ],
+    "py": [
+      "star_single",
+      "stars_multiple",
+      "pan_slavic"
+    ],
+    "si": [
+      "star_single",
+      "stars_multiple"
+    ],
+    "na": [
+      "star_single",
+      "pan_african"
+    ],
+    "ec": [
+      "stars_multiple",
+      "sun",
+      "contains_text"
+    ],
+    "jp": [
+      "sun"
+    ],
+    "bd": [
+      "sun"
+    ],
+    "ne": [
+      "sun"
+    ],
+    "pw": [
+      "sun",
+      "single_emblem_centered"
+    ],
+    "au": [
+      "cross",
+      "diagonal_element",
+      "pan_slavic"
+    ],
+    "nz": [
+      "cross",
+      "diagonal_element",
+      "pan_slavic"
+    ],
+    "fj": [
+      "cross",
+      "contains_animal",
+      "contains_text",
+      "diagonal_element"
+    ],
+    "tv": [
+      "cross",
+      "diagonal_element"
+    ],
+    "mt": [
+      "cross",
+      "coat_of_arms"
+    ],
+    "va": [
+      "cross"
+    ],
+    "pa": [
+      "canton"
+    ],
+    "cu": [
+      "canton",
+      "pan_slavic"
+    ],
+    "om": [
+      "canton",
+      "coat_of_arms",
+      "pan_arab"
+    ],
+    "ad": [
+      "contains_animal",
+      "contains_text"
+    ],
+    "bo": [
+      "contains_animal",
+      "contains_text",
+      "pan_african"
+    ],
+    "es": [
+      "contains_animal",
+      "contains_text"
+    ],
+    "hr": [
+      "contains_animal"
+    ],
+    "vu": [
+      "contains_animal"
+    ],
+    "al": [
+      "coat_of_arms"
+    ],
+    "br": [
+      "coat_of_arms"
+    ],
+    "eg": [
+      "coat_of_arms"
+    ],
+    "er": [
+      "coat_of_arms",
+      "pan_african"
+    ],
+    "ir": [
+      "coat_of_arms"
+    ],
+    "lk": [
+      "coat_of_arms",
+      "single_emblem_centered"
+    ],
+    "ls": [
+      "coat_of_arms"
+    ],
+    "tj": [
+      "coat_of_arms"
+    ],
+    "at": [
+      "triband_horizontal"
+    ],
+    "lv": [
+      "triband_horizontal"
+    ],
+    "gm": [
+      "triband_horizontal"
+    ],
+    "mx": [
+      "triband_vertical"
+    ],
+    "gt": [
+      "triband_vertical"
+    ],
+    "cy": [
+      "two_colours"
+    ],
+    "nr": [
+      "two_colours"
+    ],
+    "kz": [
+      "single_emblem_centered",
+      "contains_circle"
+    ],
+    "mr": [
+      "single_emblem_centered",
+      "pan_arab"
+    ],
+    "tr": [
+      "single_emblem_centered"
+    ],
+    "bt": [
+      "single_emblem_centered"
+    ],
+    "gy": [
+      "diagonal_element"
+    ],
+    "mz": [
+      "diagonal_element",
+      "pan_african"
+    ],
+    "gd": [
+      "diagonal_element",
+      "pan_african"
+    ],
+    "ph": [
+      "contains_circle"
+    ],
+    "uy": [
+      "contains_circle"
+    ],
+    "pt": [
+      "contains_circle"
+    ],
+    "ag": [
+      "contains_circle"
+    ],
+    "sc": [
+      "contains_circle",
+      "pan_african"
+    ],
+    "ie": [
+      "island"
+    ],
+    "gb": [
+      "island",
+      "pan_slavic"
+    ],
+    "id": [
+      "island"
+    ],
+    "ht": [
+      "island"
+    ],
+    "do": [
+      "island"
+    ],
+    "tl": [
+      "island"
+    ],
+    "lt": [
+      "pan_african"
+    ],
+    "mm": [
+      "pan_african"
+    ],
+    "cd": [
+      "pan_african"
+    ],
+    "ke": [
+      "pan_african"
+    ],
+    "mw": [
+      "pan_african"
+    ],
+    "za": [
+      "pan_african"
+    ],
+    "dz": [
+      "pan_african",
+      "pan_arab"
+    ],
+    "zm": [
+      "pan_african"
+    ],
+    "ma": [
+      "pan_arab"
+    ],
+    "tn": [
+      "pan_arab"
+    ],
+    "sa": [
+      "pan_arab"
+    ],
+    "qa": [
+      "pan_arab"
+    ],
+    "bh": [
+      "pan_arab"
+    ],
+    "lb": [
+      "pan_arab"
+    ],
+    "so": [
+      "pan_arab"
+    ],
+    "km": [
+      "pan_arab"
+    ],
+    "dj": [
+      "pan_arab"
+    ],
+    "bg": [
+      "pan_slavic"
+    ],
+    "ba": [
+      "pan_slavic"
+    ],
+    "mk": [
+      "pan_slavic"
+    ],
+    "by": [
+      "pan_slavic"
+    ],
+    "ua": [
+      "pan_slavic"
+    ],
+    "pl": [
+      "pan_slavic"
+    ],
+    "nl": [
+      "pan_slavic"
+    ],
+    "lu": [
+      "pan_slavic"
+    ],
+    "fr": [
+      "pan_slavic"
+    ],
+    "th": [
+      "pan_slavic"
+    ],
+    "kh": [
+      "pan_slavic"
+    ],
+    "cl": [
+      "pan_slavic"
+    ],
+    "us": [
+      "pan_slavic"
+    ],
+    "no": [
+      "pan_slavic"
+    ],
+    "is": [
+      "pan_slavic"
+    ]
+  },
+  "similar": {
+    "nearIdentical": [
+      [
+        "mc",
+        "id"
+      ],
+      [
+        "ro",
+        "td"
+      ],
+      [
+        "ie",
+        "ci"
+      ],
+      [
+        "ml",
+        "gn"
+      ],
+      [
+        "nl",
+        "lu"
+      ],
+      [
+        "au",
+        "nz"
+      ],
+      [
+        "sk",
+        "si"
+      ],
+      [
+        "no",
+        "is"
+      ]
+    ],
+    "families": {
+      "am": "hband3",
+      "bg": "hband3",
+      "co": "hband3",
+      "de": "hband3",
+      "ee": "hband3",
+      "ga": "hband3",
+      "hu": "hband3",
+      "lt": "hband3",
+      "lu": "hband3",
+      "nl": "hband3",
+      "ru": "hband3",
+      "sl": "hband3",
+      "ye": "arabband",
+      "at": "hband3",
+      "lv": "hband3",
+      "gm": "hband3",
+      "bo": "hband3",
+      "ls": "hband3",
+      "ir": "hband3",
+      "iq": "arabband",
+      "sy": "arabband",
+      "eg": "arabband",
+      "in": "hband3",
+      "ne": "hband3",
+      "be": "vband3",
+      "ci": "vband3",
+      "fr": "vband3",
+      "gn": "vband3",
+      "ie": "vband3",
+      "it": "vband3",
+      "ml": "vband3",
+      "ng": "vband3",
+      "ro": "vband3",
+      "td": "vband3",
+      "pe": "vband3",
+      "mx": "vband3",
+      "gt": "vband3",
+      "ad": "vband3",
+      "sn": "vband3",
+      "cm": "vband3",
+      "dk": "nordic",
+      "fi": "nordic",
+      "is": "nordic",
+      "no": "nordic",
+      "se": "nordic",
+      "au": "unionjack",
+      "nz": "unionjack",
+      "fj": "unionjack",
+      "tv": "unionjack",
+      "ae": "arabband",
+      "jo": "arabband",
+      "kw": "arabband",
+      "sd": "arabband"
+    }
+  }
+}
