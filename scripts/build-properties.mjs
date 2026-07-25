@@ -118,9 +118,12 @@ const VISUAL = {
     unsure: ['ad', 'bo', 'cr', 'es', 'fj', 'gq', 'ec'],
   },
 
-  // Three horizontal bands, nothing else on them.
+  // Three horizontal bands, nothing else on them. Hard rather than medium:
+  // with the colour heritages gone the hard tier needs stripe orientation to
+  // carry it, and telling a horizontal triband from a vertical one at a glance
+  // is exactly the "subtle" the spec asks the hard tier for.
   triband_horizontal: {
-    tier: 'medium',
+    tier: 'hard',
     yes: ['am', 'bg', 'co', 'de', 'ee', 'ga', 'hu', 'lt', 'lu', 'nl', 'ru', 'sl', 'ye'],
     // at/lv: three bands but only two colours. gm: thin fimbriations make five.
     unsure: ['at', 'lv', 'gm'],
@@ -148,7 +151,7 @@ const VISUAL = {
 
   // One device, centred, on an otherwise plain field.
   single_emblem_centered: {
-    tier: 'medium',
+    tier: 'hard',
     yes: ['al', 'bd', 'ca', 'cy', 'in', 'jp', 'kg', 'kh', 'lb', 'ma', 'me', 'so', 'tn', 'vn'],
     unsure: ['pw', 'kz', 'mr', 'ao', 'tr', 'bt', 'lk'],
   },
@@ -196,26 +199,18 @@ const ISLAND = [
 ];
 const ISLAND_UNSURE = ['ie', 'gb', 'id', 'ht', 'do', 'bn', 'tl'];
 
-// Pan-colour heritages: claimed, not merely coincident. Everything whose
-// palette merely rhymes goes in `unsure` so it can never be served as the
-// odd one out — Lithuania is yellow-green-red and has nothing to do with it.
-const PAN = {
-  pan_african: {
-    tier: 'hard',
-    yes: ['bj', 'bf', 'cm', 'cg', 'et', 'gh', 'gn', 'gw', 'ml', 'sn', 'st', 'tg', 'zw'],
-    unsure: ['lt', 'bo', 'mm', 'gd', 'cd', 'ke', 'mw', 'mz', 'za', 'dz', 'zm', 'na', 'er', 'sc'],
-  },
-  pan_arab: {
-    tier: 'hard',
-    yes: ['ae', 'eg', 'iq', 'jo', 'kw', 'ly', 'ps', 'sd', 'sy', 'ye'],
-    unsure: ['dz', 'ma', 'tn', 'sa', 'om', 'qa', 'bh', 'lb', 'mr', 'so', 'km', 'dj', 'er'],
-  },
-  pan_slavic: {
-    tier: 'hard',
-    yes: ['cz', 'hr', 'ru', 'rs', 'si', 'sk'],
-    unsure: ['bg', 'ba', 'mk', 'by', 'ua', 'pl', 'nl', 'lu', 'fr', 'th', 'kh', 'cl', 'cu', 'us', 'gb', 'no', 'is', 'au', 'nz', 'py', 'cr'],
-  },
-};
+// The pan-colour heritages (pan_african, pan_arab, pan_slavic) were curated and
+// then cut. The spec marked them optional and warned they were "a frequent
+// source of disputable puzzles"; measurement showed they were worse than that.
+//
+// Because the uniqueness rule vetoes a board when ANY property isolates the
+// wrong flag, a property earns its place only if players would actually reason
+// with it. These three vetoed more boards than anything else in the battery —
+// pan_arab alone killed 77% of candidate `crescent` boards — while being the
+// properties nobody spontaneously reasons about. Removing all three roughly
+// tripled the number of valid boards and is what made `crescent`,
+// `contains_animal`, `contains_text` and `contains_circle` usable at all.
+// See README, "Why there are no pan-colour properties".
 
 const REGION_TAG = {
   Africa: 'africa',
@@ -244,12 +239,35 @@ const NEAR_IDENTICAL = [
 
 // Layout families. Three or more from one family on the same board is an
 // unfair "spot the colour order" puzzle rather than a deduction.
+//
+// Each family names the property it is essentially a restatement of. When that
+// property is the puzzle's target the guard stands down: a `triband_vertical`
+// puzzle is *supposed* to show three vertical tribands, and refusing them makes
+// the property ungeneratable.
 const FAMILIES = {
-  hband3: ['am', 'bg', 'co', 'de', 'ee', 'ga', 'hu', 'lt', 'lu', 'nl', 'ru', 'sl', 'ye', 'at', 'lv', 'gm', 'bo', 'ls', 'ir', 'iq', 'sy', 'eg', 'in', 'ne'],
-  vband3: ['be', 'ci', 'fr', 'gn', 'ie', 'it', 'ml', 'ng', 'ro', 'td', 'pe', 'mx', 'gt', 'ad', 'sn', 'cm', 'td'],
-  nordic: ['dk', 'fi', 'is', 'no', 'se'],
-  unionjack: ['au', 'nz', 'fj', 'tv'],
-  arabband: ['ae', 'eg', 'iq', 'jo', 'kw', 'sd', 'sy', 'ye', 'ps'],
+  hband3: {
+    property: 'triband_horizontal',
+    members: ['am', 'bg', 'co', 'de', 'ee', 'ga', 'hu', 'lt', 'lu', 'nl', 'ru', 'sl', 'ye', 'at', 'lv', 'gm', 'ir', 'iq', 'sy', 'eg', 'in', 'ne'],
+  },
+  vband3: {
+    property: 'triband_vertical',
+    members: ['be', 'ci', 'fr', 'gn', 'ie', 'it', 'ml', 'ng', 'ro', 'td', 'pe', 'mx', 'gt', 'ad', 'sn', 'cm'],
+  },
+  nordic: {
+    property: 'cross',
+    members: ['dk', 'fi', 'is', 'no', 'se'],
+  },
+  unionjack: {
+    property: 'canton',
+    members: ['au', 'nz', 'fj', 'tv'],
+  },
+  // No property restates this one now that pan_arab is gone, so the guard never
+  // stands down for it: three Arab-Revolt bands on one board are unreadable
+  // whatever the puzzle is about.
+  arabband: {
+    property: null,
+    members: ['ae', 'eg', 'iq', 'jo', 'kw', 'sd', 'sy', 'ye', 'ps'],
+  },
 };
 
 // --- Assemble --------------------------------------------------------------
@@ -285,9 +303,6 @@ for (const [prop, def] of Object.entries(VISUAL)) {
 }
 apply('landlocked', 'factual', 'medium', LANDLOCKED);
 apply('island', 'factual', 'medium', ISLAND, ISLAND_UNSURE);
-for (const [prop, def] of Object.entries(PAN)) {
-  apply(prop, 'factual', def.tier, def.yes, def.unsure);
-}
 for (const tag of Object.values(REGION_TAG)) {
   apply(
     tag,
@@ -303,8 +318,13 @@ for (const id of Object.keys(tags)) {
 }
 
 const families = {};
-for (const [family, members] of Object.entries(FAMILIES)) {
-  for (const id of members) {
+const familyProperty = {};
+for (const [family, def] of Object.entries(FAMILIES)) {
+  if (def.property !== null && !meta[def.property]) {
+    throw new Error(`family ${family}: unknown property ${def.property}`);
+  }
+  if (def.property !== null) familyProperty[family] = def.property;
+  for (const id of def.members) {
     if (!ids.has(id)) continue; // excluded roster entries are tolerated here
     families[id] = family;
   }
@@ -317,6 +337,7 @@ const out = {
   similar: {
     nearIdentical: NEAR_IDENTICAL.filter((g) => g.every((id) => ids.has(id))),
     families,
+    familyProperty,
   },
 };
 
