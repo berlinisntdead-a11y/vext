@@ -27,7 +27,10 @@ committed:
 | `build-data.mjs` | writes `data/countries.json` from the curated roster |
 | `fetch-flags.mjs` | downloads SVGs from flagcdn.com into `flags/` (idempotent) |
 | `build-properties.mjs` | assembles `data/properties.json` from the reference lists |
+| `build-puzzles.mjs` | searches the valid-board space, writes `data/puzzles.json` |
 | `verify-data.mjs` | asserts every invariant the generator relies on |
+
+Run them in that order after any data change.
 
 ## The roster
 
@@ -63,6 +66,36 @@ does have a crescent becomes an unsolvable puzzle. When in doubt, a country goes
 in UNSURE — removed from both pools rather than silently served as a wrong
 answer.
 
+### Why there are no pan-colour properties
+
+`pan_african`, `pan_arab` and `pan_slavic` were curated, measured, and cut.
+
+The uniqueness rule vetoes a board when **any** property isolates the wrong
+flag. That makes each property a tax on every other property, so one earns its
+place only if a player would actually reason with it. These three were the
+worst offenders in the battery — `pan_arab` alone killed 77% of candidate
+`crescent` boards — while being the properties nobody reasons about
+spontaneously.
+
+With all three in, **zero** easy-tier properties had a workable pool at four
+flags: `crescent` admitted 48 valid boards in total, `contains_animal` 6,
+`sun` 7. Removing them roughly tripled the valid space and is the only reason
+`crescent`, `contains_animal`, `contains_text` and `contains_circle` are
+playable. `triband_horizontal` and `single_emblem_centered` moved to the hard
+tier to keep it stocked.
+
+### Target properties vs checked properties
+
+Every property in the battery is **checked** on every board. A property is also
+usable as a **target** only if its verified pool reaches `MIN_POOL` (60).
+
+Below that line, and so checked but never the point of a puzzle: `canton`,
+`oceania`, `south_america`, `sun`. They still veto ambiguous boards; they just
+never ask the question.
+
+That leaves 19 usable target properties at each board size — 5 easy, 10 medium,
+4 hard.
+
 ### Properties cut from the spec's vocabulary
 
 Each fell below the six-member floor, which would leave hard mode serving the
@@ -88,6 +121,35 @@ boards.
 The answer being isolated by several correlated properties is fine — that only
 makes the puzzle easier. The failure is any property fingering a *different*
 single flag.
+
+## Why the puzzles are precomputed
+
+A random board clears the uniqueness check 0.1–0.5% of the time, and the valid
+boards are not spread evenly: for several properties the entire solution space
+is a few dozen boards. Searching at runtime found valid boards fine, but every
+search converges on the same corner of the space, so the same four flags came
+round roughly every fourth day — 23% of puzzles repeated inside 60 days.
+
+So the search runs once, offline, and `data/puzzles.json` holds 15,559 verified
+boards. At runtime a puzzle is chosen by walking its property's pool with a
+prime stride, which turns "no repeat within 60 days" from luck into arithmetic:
+the stride is a bijection, so consecutive uses of a property cannot collide
+until the pool is exhausted.
+
+Two consequences worth knowing:
+
+- **Properties rotate, they are not chosen at random.** Random choice used
+  `contains_animal` twice in 500 days against `island`'s 246 — and, more
+  importantly, made "which use of this property is this?" unknowable, leaving
+  the pool indexable only by the global slot number. Rotating per tier means
+  the ordinal divides cleanly into *which property* and *which use of it*.
+- **Pools are globally deduplicated.** One set of flags can be a valid board
+  for two different targets — {Antigua, Barbados, Bahamas, Argentina} works as
+  both `island` and `north_america` — and serving it twice is a repeat whatever
+  it was about. Scarce properties claim their boards first.
+
+The runtime still re-runs the uniqueness check on whatever it pulls from the
+pool, and skips to the next entry rather than serving something unsolvable.
 
 ## Layout
 
