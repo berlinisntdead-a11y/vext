@@ -51,9 +51,15 @@ export function nextRoundAt(localDate) {
   return d;
 }
 
-/** Slot seed. Documented shape: "oddflag-<puzzleNo>-<slot>". */
+/**
+ * The name, in one place. It appears in the share string she texts you, so it
+ * is worth only ever changing here.
+ */
+export const APP_NAME = 'Vext';
+
+/** Slot seed. Documented shape: "vext-<puzzleNo>-<slot>". */
 export function slotSeed(puzzleNo, slot) {
-  return `oddflag-${puzzleNo}-${slot}`;
+  return `vext-${puzzleNo}-${slot}`;
 }
 
 /**

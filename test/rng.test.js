@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import { hashSeed, mulberry32, rngFrom, randInt, shuffled, sample } from '../js/rng.js';
 
 test('hashSeed is stable and unsigned', () => {
-  assert.equal(hashSeed('oddflag-142-0'), hashSeed('oddflag-142-0'));
-  assert.ok(hashSeed('oddflag-142-0') >= 0);
+  assert.equal(hashSeed('vext-142-0'), hashSeed('vext-142-0'));
+  assert.ok(hashSeed('vext-142-0') >= 0);
   assert.ok(Number.isInteger(hashSeed('')));
 });
 
 test('seeds one character apart diverge', () => {
-  const a = hashSeed('oddflag-142-0');
-  const b = hashSeed('oddflag-142-1');
+  const a = hashSeed('vext-142-0');
+  const b = hashSeed('vext-142-1');
   assert.notEqual(a, b);
   // Not merely different — far apart, so slot 0 and slot 1 do not correlate.
   assert.ok(Math.abs(a - b) > 1000);

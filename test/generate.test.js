@@ -71,7 +71,7 @@ test('nextRoundAt is the following local midnight', () => {
 });
 
 test('slot seeds have the documented shape', () => {
-  assert.equal(slotSeed(142, 3), 'oddflag-142-3');
+  assert.equal(slotSeed(142, 3), 'vext-142-3');
 });
 
 // --- the guarantees ---------------------------------------------------------

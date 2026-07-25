@@ -76,7 +76,7 @@ export function buildWorld(countries, properties, puzzles = null) {
   for (const size of Object.keys(puzzles ?? {})) {
     usable[size] = { easy: [], medium: [], hard: [] };
     const available = Object.keys(puzzles[size]).filter((p) => puzzles[size][p].length > 0);
-    for (const prop of shuffled(rngFrom(`oddflag|rotation|${size}`), available.sort())) {
+    for (const prop of shuffled(rngFrom(`vext|rotation|${size}`), available.sort())) {
       usable[size][properties.meta[prop].tier].push(prop);
     }
   }
@@ -327,7 +327,7 @@ function tierOrder(tier, allowedTiers) {
  *
  * @param {object} world
  * @param {object} opts
- * @param {string} opts.seed         e.g. "oddflag-142-3"; only positions flags
+ * @param {string} opts.seed         e.g. "vext-142-3"; only positions flags
  * @param {number} opts.ordinal      how many slots of this tier came before
  * @param {string} opts.tier         preferred target-property tier
  * @param {number} opts.boardSize    4 (easy) or 6 (hard)

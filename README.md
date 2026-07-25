@@ -1,4 +1,4 @@
-# Oddflag
+# Vext
 
 A daily flag-deduction game. Five puzzles a day; each shows four flags (six in
 hard mode) where all but one share some property — a crescent, a landlocked
@@ -7,8 +7,8 @@ country, a coat of arms. Tap the odd one out.
 Static files only. No backend, no build step, no runtime network access, no
 accounts, no analytics. Deploy by dragging the folder onto Netlify.
 
-> `Oddflag` is a placeholder. The name appears in every share string; it lives
-> in one constant so it is a one-line change.
+The name lives in one constant, `APP_NAME` in `js/round.js`, because it appears
+in every share string.
 
 ## Running
 
