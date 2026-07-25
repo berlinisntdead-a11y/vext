@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="A daily flag puzzle. Three flags share something. One does not." />
+    <title>Vext</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="wordmark">Vext</h1>
+      <p class="puzzle-no" id="puzzle-no"></p>
+      <div class="topbar-actions">
+        <span class="streak" id="streak" hidden></span>
+        <button type="button" id="settings-toggle" class="icon-button" aria-expanded="false" aria-controls="settings">
+          Settings
+        </button>
+      </div>
+    </header>
+
+    <div class="settings" id="settings" hidden>
+      <fieldset>
+        <legend>Mode</legend>
+        <label><input type="radio" name="mode" value="easy" /> Easy — four flags, two tries</label>
+        <label><input type="radio" name="mode" value="hard" /> Hard — six flags, one try</label>
+        <p class="note">Switching restarts today's round — the boards are different sizes.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Display</legend>
+        <label><input type="checkbox" id="opt-colourblind" /> Colourblind palette</label>
+        <label><input type="checkbox" id="opt-reduced-motion" /> Reduce motion</label>
+      </fieldset>
+      <p class="note" id="mastery"></p>
+    </div>
+
+    <main id="main">
+      <!-- Playing -->
+      <section class="play" id="play" hidden>
+        <ol class="progress" id="progress" aria-label="Round progress"></ol>
+        <p class="prompt">
+          All but one share something. <strong>Tap the odd one out.</strong>
+        </p>
+        <div class="board" id="board" role="group" aria-label="Flags"></div>
+        <p class="hint" id="hint" role="status" aria-live="polite"></p>
+        <button type="button" class="button ghost" id="reveal-category" hidden>
+          Reveal the category
+        </button>
+      </section>
+
+      <!-- Finished -->
+      <section class="review" id="review" hidden>
+        <h2 id="review-heading">Round complete</h2>
+        <p class="score" id="review-score"></p>
+        <p class="streak-note" id="streak-note" role="status" aria-live="polite"></p>
+        <ol class="review-list" id="review-list"></ol>
+        <div class="review-actions">
+          <button type="button" class="button" id="share">Share result</button>
+          <span class="share-status" id="share-status" role="status" aria-live="polite"></span>
+        </div>
+        <p class="countdown" id="countdown"></p>
+      </section>
+
+      <p class="loading" id="loading">Loading…</p>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
