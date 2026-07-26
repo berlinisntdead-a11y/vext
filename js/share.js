@@ -6,6 +6,9 @@
 import { APP_NAME } from './round.js';
 import { RESULT, roundScore } from './state.js';
 
+/** Where the game lives. Change this and the deploy target together. */
+export const GAME_URL = 'https://berlinisntdead-a11y.github.io/vext/';
+
 /**
  * Squares per result. Two per row, so the grid stays narrow in a chat bubble.
  * The rows say how each puzzle was solved, never which flag was the answer.
@@ -43,8 +46,17 @@ function row(result, s, blank) {
  * @param {number} [opts.streak]
  * @param {boolean} [opts.colourblind]
  * @param {boolean} [opts.dark]       ⬛ instead of ⬜ in dark mode
+ * @param {string|null} [opts.url]    pass null to leave the link off
  */
-export function shareText({ puzzleNo, mode, results, streak = 0, colourblind = false, dark = false }) {
+export function shareText({
+  puzzleNo,
+  mode,
+  results,
+  streak = 0,
+  colourblind = false,
+  dark = false,
+  url = GAME_URL,
+}) {
   const s = colourblind ? SQUARES.colourblind : SQUARES.default;
   const blank = dark ? s.blankDark : s.blank;
 
@@ -57,8 +69,14 @@ export function shareText({ puzzleNo, mode, results, streak = 0, colourblind = f
     .filter(Boolean)
     .join(' · ');
 
-  // No URL: she knows where the game lives.
-  return [header, ...results.map((r) => row(r, s, blank))].join('\n');
+  const lines = [header, ...results.map((r) => row(r, s, blank))];
+
+  // The link goes last, after a blank line: chat apps build their preview card
+  // from the final URL, and keeping it off the grid means the squares still
+  // read as a block if the preview does not render.
+  if (url) lines.push('', `Try your luck: ${url}`);
+
+  return lines.join('\n');
 }
 
 /**

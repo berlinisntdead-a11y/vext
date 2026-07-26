@@ -7,8 +7,11 @@ country, a coat of arms. Tap the odd one out.
 Static files only. No backend, no build step, no runtime network access, no
 accounts, no analytics. Deploy by dragging the folder onto Netlify.
 
+Played at **https://berlinisntdead-a11y.github.io/vext/**
+
 The name lives in one constant, `APP_NAME` in `js/round.js`, because it appears
-in every share string.
+in every share string. The deployed URL lives in `GAME_URL` in `js/share.js` —
+change that and the deploy target together.
 
 ## Running
 

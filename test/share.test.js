@@ -1,14 +1,34 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { shareText, shareResult } from '../js/share.js';
+import { shareText, shareResult, GAME_URL } from '../js/share.js';
 
-const base = { puzzleNo: 142, mode: 'hard', results: [1, 2, 1, 0, -1], streak: 18 };
+// `url: null` keeps the grid assertions readable; the link has its own tests.
+const base = { puzzleNo: 142, mode: 'hard', results: [1, 2, 1, 0, -1], streak: 18, url: null };
 
 test('the documented example renders exactly', () => {
   assert.equal(
     shareText(base),
     ['Vext #142 · hard · 4/5 · 🔥18', '🟩⬜', '🟨🟩', '🟩⬜', '🟦⬜', '🟥🟥'].join('\n'),
   );
+});
+
+test('the link comes last, after a blank line', () => {
+  const lines = shareText({ ...base, url: undefined }).split('\n');
+  assert.equal(lines.at(-1), `Try your luck: ${GAME_URL}`);
+  assert.equal(lines.at(-2), '', 'a blank line separates the grid from the link');
+  assert.equal(lines.length, 8, 'header + 5 rows + blank + link');
+});
+
+test('the link is on by default', () => {
+  assert.ok(shareText({ puzzleNo: 1, mode: 'easy', results: [1] }).includes(GAME_URL));
+});
+
+test('the link can be left off', () => {
+  assert.ok(!shareText(base).includes('http'));
+});
+
+test('GAME_URL points at the deployed site', () => {
+  assert.match(GAME_URL, /^https:\/\/.+\/$/, 'https and a trailing slash');
 });
 
 test('the mode is always in the header', () => {
@@ -54,8 +74,10 @@ test('never uses flag emoji', () => {
   assert.ok(!/[\u{1F1E6}-\u{1F1FF}]/u.test(text), 'regional indicator found in share text');
 });
 
-test('carries no URL', () => {
-  assert.ok(!/https?:|\.com|\.app/.test(shareText(base)));
+test('the grid rows never contain the link', () => {
+  // Whatever else changes, the squares must stay a clean block.
+  const rows = shareText({ ...base, url: undefined }).split('\n').slice(1, 6);
+  for (const line of rows) assert.ok(!/https?:/.test(line), `link leaked into "${line}"`);
 });
 
 test('a six-puzzle round would still render one row each', () => {
